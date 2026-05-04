@@ -12,7 +12,7 @@ import org.springframework.web.bind.annotation.RestController;
 public class TinyURLController {
     @GetMapping
     public ResponseEntity<String> getURL(@PathVariable String ID){
-        String res = "Hello World";
+        String res = "Hello World" + ID;
         return ResponseEntity.ok(res);
     }
 }
